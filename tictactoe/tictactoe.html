@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#f5f0e8" />
+  <title>Tic Tac Toe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Unbounded:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+  <h1><span class="x">TIC</span> <span class="o">TAC</span> TOE</h1>
+
+  <div class="scoreboard">
+    <div class="score-block x">
+      <div class="score-label" id="label-x">Pemain X</div>
+      <div class="score-num" id="score-x">0</div>
+    </div>
+    <div class="score-block draw">
+      <div class="score-label">Seri</div>
+      <div class="score-num" id="score-draw">0</div>
+    </div>
+    <div class="score-block o">
+      <div class="score-label" id="label-o">Pemain O</div>
+      <div class="score-num" id="score-o">0</div>
+    </div>
+  </div>
+
+  <div class="status" id="status">Giliran X</div>
+
+  <div class="board-wrap">
+    <div class="board" id="board"></div>
+    <canvas class="win-canvas" id="win-canvas"></canvas>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn primary" onclick="resetBoard()">Main Lagi</button>
+    <button class="btn" onclick="resetAll()">Reset Skor</button>
+    <button class="btn" id="mode-btn" onclick="toggleMode()">vs AI</button>
+  </div>
+
+  <div class="mode-label" id="mode-label">2 Pemain</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
