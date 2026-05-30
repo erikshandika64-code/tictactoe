@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suit!</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>SUIT!</h1>
+    <p class="subtitle">Gunting · Kertas · Batu</p>
+
+    <div class="scoreboard">
+      <div class="score-card you">
+        <div class="label">Kamu</div>
+        <div class="number" id="s-you">0</div>
+      </div>
+      <div class="score-card draw">
+        <div class="label">Seri</div>
+        <div class="number" id="s-draw">0</div>
+      </div>
+      <div class="score-card com">
+        <div class="label">Komputer</div>
+        <div class="number" id="s-com">0</div>
+      </div>
+    </div>
+
+    <div class="arena" id="arena">
+      <div class="arena-row">
+        <div class="player-side">
+          <div class="lbl">Kamu</div>
+          <span class="emoji-display" id="em-you">🤔</span>
+        </div>
+        <div class="vs">VS</div>
+        <div class="player-side">
+          <div class="lbl">Komputer</div>
+          <span class="emoji-display" id="em-com">🤔</span>
+        </div>
+      </div>
+      <div class="result-text" id="result-text">Pilih senjatamu!</div>
+      <div class="result-detail" id="result-detail">
+        Tekan salah satu di bawah
+      </div>
+    </div>
+
+    <div class="choices">
+      <button class="choice-btn" onclick="play('gunting')">
+        <span class="icon">✂️</span>
+        <span class="name">Gunting</span>
+      </button>
+      <button class="choice-btn" onclick="play('kertas')">
+        <span class="icon">📄</span>
+        <span class="name">Kertas</span>
+      </button>
+      <button class="choice-btn" onclick="play('batu')">
+        <span class="icon">🪨</span>
+        <span class="name">Batu</span>
+      </button>
+    </div>
+
+    <div class="bottom-row">
+      <button class="reset-btn" onclick="reset()">Reset Skor</button>
+      <button class="mute-btn" id="mute-btn" onclick="toggleMute()">🔊 Suara</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
